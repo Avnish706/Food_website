@@ -75,8 +75,32 @@
                                         <td><a href="#" class="btn-delete">&times;</a></td>
                                     </tr>
                                     <tr>
+                                        <td><img src="img/category/Fries.jpg" alt="Food"></td>
+                                        <td>Fries</td>
+                                        <td>$ 8.00</td>
+                                        <td>1</td>
+                                        <td>$ 8.00</td>
+                                        <td><a href="#" class="btn-delete">&times;</a></td>
+                                    </tr>
+                                    <tr>
+                                        <td><img src="img/category/Noodles.jpg" alt="Food"></td>
+                                        <td>Noodles</td>
+                                        <td>$ 8.00</td>
+                                        <td>1</td>
+                                        <td>$ 8.00</td>
+                                        <td><a href="#" class="btn-delete">&times;</a></td>
+                                    </tr>
+                                    <tr>
+                                        <td><img src="img/category/Momos.jpeg" alt="Food"></td>
+                                        <td>Momos</td>
+                                        <td>$ 8.00</td>
+                                        <td>1</td>
+                                        <td>$ 8.00</td>
+                                        <td><a href="#" class="btn-delete">&times;</a></td>
+                                    </tr>
+                                    <tr>
                                         <th colspan="4">Total</th>
-                                        <th>$24.00$</th>
+                                        <th>$48.00</th>
                                         <th></th>
                                     </tr>
                                 </table>
@@ -96,22 +120,29 @@
             <h2 class="text-center">Get in touch</h2>
             <div class="heading-border"></div>
 
-            <form action="" class="form">
-                <fieldset>
-                    <legend>Contact Us</legend>
-                    <p class="label">Full Name</p>
-                    <input type="text" placeholder="Enter your name..." required>
-                    <p class="label">Email</p>
-                    <input type="email" placeholder="Enter your email..." required>
-                    <p class="label">Phone Number</p>
-                    <input type="contact" placeholder="Enter your phone..." required>
-                    <p class="label">Subject</p>
-                    <input type="text" placeholder="Enter your subject..." required>
-                    <p class="label">Message</p>
-                    <textarea name="" id="" rows="5" placeholder="Enter your message..." required></textarea>
-                    <input type="submit" value="Submit" class="btn-primary">
-                </fieldset>
-            </form>
+           <form action="https://formspree.io/f/mblkkvdn" method="POST" class="form">
+  <fieldset>
+    <legend>Contact Us</legend>
+
+    <p class="label">Full Name</p>
+    <input type="text" name="name" placeholder="Enter your name..." required>
+
+    <p class="label">Email</p>
+    <input type="email" name="email" placeholder="Enter your email..." required>
+
+    <p class="label">Phone Number</p>
+    <input type="tel" name="phone" placeholder="Enter your phone..." required>
+
+    <p class="label">Subject</p>
+    <input type="text" name="subject" placeholder="Enter your subject..." required>
+
+    <p class="label">Message</p>
+    <textarea name="message" rows="5" placeholder="Enter your message..." required></textarea>
+
+    <input type="submit" value="Submit" class="btn-primary">
+  </fieldset>
+</form>
+    <!-- <div id="form-message" style="display:none; color: green;">Thank you! Your message has been sent.</div> -->
         </div>
     </section>
     <!-- Contact Section End -->
@@ -131,9 +162,9 @@
             <div class="grid-3">
                 <div class="text-center">
                     <h3>About Us</h3><br>
-                    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Placeat officia, temporibus expedita dicta eligendi harum architecto fugiat sint, laudantium omnis animi. Voluptas praesentium maiores minima pariatur necessitatibus consequuntur, similique assumenda.</p>
+                    <p>Welcome to Online Food Delivery Website, your go-to destination for discovering and ordering your favorite foods online. From piping hot pizzas to juicy burgers and fresh sandwiches, we offer a wide variety of mouthwatering meals to satisfy every craving. Explore our menu, add your favorites to the cart, and enjoy a seamless ordering experience—all from the comfort of your home. Have a question or special request? Our team is just a message away. Delicious food is just a few clicks from your doorstep!.</p>
                 </div>
-                <div class="texr-center">
+                <div class="text-center">
                     <h3>Site Map</h3><br>
                     <div class="site-links">
                         <a href="categories.html">Categories</a>
@@ -143,7 +174,7 @@
                         <a href="login.html">Login</a>
                     </div>
                 </div>
-                <div class="social-links">
+                <!-- <div class="social-links">
                     <h3>Social Links</h3><br>
                     <div class="social">
                         <ul>
@@ -154,7 +185,7 @@
                             <li><a href="#"><img src="https://img.icons8.com/color/48/null/youtube-play.png"/></a></li>
                         </ul>
                     </div>
-                </div>
+                </div> -->
             </div>
         </div>
     </section>
@@ -163,7 +194,7 @@
     <!-- Copyright Section start -->
     <section class="copyright">
         <div class="container text-center">
-            <p>All rights reserved. Design By <a href="#">Code Arcade</a></p>
+            <p>All rights reserved. Design By <a href="#">Avnish Jha</a></p>
         </div>
         <a id="back-to-top" class="btn-primary">
             <i class="fa fa-angle-double-up"></i>
